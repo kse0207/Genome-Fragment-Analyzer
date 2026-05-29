@@ -1,0 +1,235 @@
+GCA_000858485.1.gbff	Spain
+GCA_003032865.1.gbff	Portugal
+GCA_003032885.1.gbff	Portugal
+GCA_003032905.1.gbff	Kenya
+GCA_003032915.1.gbff	Kenya
+GCA_003033005.1.gbff	Italy
+GCA_003047675.1.gbff	Benin
+GCA_003047695.1.gbff	Portugal
+GCA_003047715.1.gbff	Spain
+GCA_003047755.2.gbff	Georgia
+GCA_003815175.1.gbff	Uganda
+GCA_003815195.1.gbff	Uganda
+GCA_003815215.1.gbff	Uganda
+GCA_003815235.1.gbff	Uganda
+GCA_003815255.1.gbff	Uganda
+GCA_003815295.1.gbff	Poland
+GCA_003815315.1.gbff	Poland
+GCA_003815335.1.gbff	Poland
+GCA_003815355.1.gbff	Poland
+GCA_003815375.1.gbff	Poland
+GCA_003815395.1.gbff	Poland
+GCA_003815435.3.gbff	China
+GCA_004135325.1.gbff	China
+GCA_004338215.1.gbff	China
+GCA_004338235.1.gbff	China
+GCA_007310655.1.gbff	China
+GCA_007998955.1.gbff	Ukraine
+GCA_009685485.1.gbff	China
+GCA_009708375.3.gbff	Zambia
+GCA_009708395.3.gbff	South Africa
+GCA_009708415.3.gbff	South Africa
+GCA_009760425.1.gbff	Hungary
+GCA_011064655.1.gbff	China
+GCA_011064665.1.gbff	China
+GCA_011317665.2.gbff	South Africa
+GCA_011317695.2.gbff	South Africa
+GCA_011317745.2.gbff	Zaire
+GCA_011604225.1.gbff	Italy
+GCA_011604235.1.gbff	Italy
+GCA_011604245.1.gbff	Italy
+GCA_011604255.1.gbff	Italy
+GCA_011604265.1.gbff	Italy
+GCA_011604275.1.gbff	Italy
+GCA_011604285.1.gbff	Italy
+GCA_011604295.1.gbff	Italy
+GCA_011604305.1.gbff	Italy
+GCA_011604315.1.gbff	Italy
+GCA_011604325.1.gbff	Italy
+GCA_011604335.1.gbff	Italy
+GCA_013387575.1.gbff	China
+GCA_013426255.1.gbff	China
+GCA_015354195.1.gbff	Viet Nam
+GCA_015354205.1.gbff	Viet Nam
+GCA_015887485.1.gbff	Italy
+GCA_015887495.1.gbff	Italy
+GCA_017121565.1.gbff	Democratic Republic of the Congo
+GCA_017347645.1.gbff	China
+GCA_017498705.1.gbff	China
+GCA_017654195.1.gbff	Timor-Leste
+GCA_018350265.1.gbff	Russia
+GCA_018350275.1.gbff	Russia
+GCA_018350305.1.gbff	Russia
+GCA_019359815.1.gbff	Burundi
+GCA_019359825.1.gbff	Malawi
+GCA_019823825.1.gbff	Democratic Republic of the Congo
+GCA_020543575.1.gbff	Italy
+GCA_020543585.1.gbff	Italy
+GCA_020543595.1.gbff	Italy
+GCA_020543605.1.gbff	Italy
+GCA_020543615.1.gbff	Italy
+GCA_020543625.1.gbff	Italy
+GCA_020543635.1.gbff	Italy
+GCA_020543645.1.gbff	Italy
+GCA_020543655.1.gbff	Italy
+GCA_020543665.1.gbff	Italy
+GCA_020543675.1.gbff	Italy
+GCA_020543685.1.gbff	Italy
+GCA_020543695.1.gbff	Italy
+GCA_020543705.1.gbff	Italy
+GCA_020543715.1.gbff	Italy
+GCA_020543725.1.gbff	Italy
+GCA_020543735.1.gbff	Italy
+GCA_020543745.1.gbff	Italy
+GCA_020543755.1.gbff	Italy
+GCA_020543765.1.gbff	Italy
+GCA_020543775.1.gbff	Italy
+GCA_020543785.1.gbff	Italy
+GCA_020543795.1.gbff	Italy
+GCA_020543805.1.gbff	Italy
+GCA_020543815.1.gbff	Italy
+GCA_020543825.1.gbff	Italy
+GCA_020543835.1.gbff	Italy
+GCA_020543845.1.gbff	Italy
+GCA_020543855.1.gbff	Italy
+GCA_020543865.1.gbff	Italy
+GCA_020543875.1.gbff	Italy
+GCA_020543885.1.gbff	Italy
+GCA_020543895.1.gbff	Italy
+GCA_020543905.1.gbff	Italy
+GCA_020543915.1.gbff	Italy
+GCA_020543925.1.gbff	Italy
+GCA_020543995.1.gbff	Italy
+GCA_020544005.1.gbff	Italy
+GCA_020544015.1.gbff	Italy
+GCA_020882755.1.gbff	China
+GCA_020882765.1.gbff	China
+GCA_021125855.1.gbff	Italy
+GCA_021125865.1.gbff	Italy
+GCA_022516275.1.gbff	China
+GCA_022828505.1.gbff	India
+GCA_022828515.1.gbff	India
+GCA_023159385.1.gbff	India
+GCA_023159395.1.gbff	India
+GCA_024637735.2.gbff	Philippines
+GCA_024707755.1.gbff	China
+GCA_024824975.1.gbff	Russia
+GCA_024824985.1.gbff	Russia
+GCA_024824995.1.gbff	Russia
+GCA_024825005.1.gbff	Russia
+GCA_024825015.1.gbff	Russia
+GCA_024825025.1.gbff	Russia
+GCA_024825035.1.gbff	Russia
+GCA_024825045.1.gbff	Russia
+GCA_024825055.1.gbff	Russia
+GCA_025758315.2.gbff	Italy
+GCA_025758325.2.gbff	Italy
+GCA_025758355.1.gbff	Italy
+GCA_025758365.1.gbff	Italy
+GCA_025787675.1.gbff	China
+GCA_025787685.1.gbff	China
+GCA_025887105.1.gbff	Japan
+GCA_025887115.1.gbff	Japan
+GCA_025887125.1.gbff	Japan
+GCA_025887135.1.gbff	Japan
+GCA_026411225.1.gbff	China
+GCA_026432165.1.gbff	China
+GCA_026432175.1.gbff	China
+GCA_027920685.1.gbff	China
+GCA_027920695.1.gbff	Italy
+GCA_029218195.1.gbff	Tanzania
+GCA_029218205.1.gbff	Tanzania
+GCA_029218215.1.gbff	Tanzania
+GCA_029218225.1.gbff	Tanzania
+GCA_029218235.1.gbff	Tanzania
+GCA_029625515.1.gbff	Italy
+GCA_029816885.1.gbff	China
+GCA_029816915.1.gbff	China
+GCA_029816925.1.gbff	China
+GCA_029948205.1.gbff	China
+GCA_030504015.1.gbff	China
+GCA_030517835.1.gbff	Philippines
+GCA_030517845.1.gbff	Philippines
+GCA_030517855.1.gbff	Philippines
+GCA_030517865.1.gbff	Philippines
+GCA_030517875.1.gbff	Philippines
+GCA_030517885.1.gbff	Philippines
+GCA_030517895.1.gbff	Philippines
+GCA_030517905.1.gbff	Philippines
+GCA_030517915.1.gbff	Philippines
+GCA_030517925.1.gbff	Philippines
+GCA_030555255.1.gbff	China
+GCA_031281775.1.gbff	None
+GCA_031322375.1.gbff	China
+GCA_031781545.1.gbff	China
+GCA_031781555.1.gbff	China
+GCA_031954085.2.gbff	China
+GCA_032255495.1.gbff	China
+GCA_032255565.1.gbff	Cameroon
+GCA_032255575.1.gbff	Cameroon
+GCA_032255605.1.gbff	Portugal
+GCA_032435635.1.gbff	Italy
+GCA_032435645.1.gbff	Italy
+GCA_032435655.1.gbff	Italy
+GCA_032435665.1.gbff	Italy
+GCA_032435675.1.gbff	Italy
+GCA_032435685.1.gbff	Italy
+GCA_032435695.1.gbff	Italy
+GCA_032435705.1.gbff	Italy
+GCA_032435725.1.gbff	Italy
+GCA_032435735.1.gbff	Italy
+GCA_032435745.1.gbff	Italy
+GCA_032435755.1.gbff	Italy
+GCA_033311035.1.gbff	Indonesia
+GCA_033440495.1.gbff	Serbia
+GCA_033440595.1.gbff	Serbia
+GCA_033440645.1.gbff	Serbia
+GCA_034859545.1.gbff	China
+GCA_034859555.1.gbff	China
+GCA_034859565.1.gbff	China
+GCA_034859575.1.gbff	China
+GCA_034859585.1.gbff	China
+GCA_034859595.1.gbff	China
+GCA_034859605.1.gbff	China
+GCA_035134395.1.gbff	None
+GCA_035134435.1.gbff	None
+GCA_036418405.1.gbff	Namibia
+GCA_036924225.1.gbff	None
+GCA_036979595.1.gbff	China
+GCA_038022465.1.gbff	China
+GCA_038022475.1.gbff	Viet Nam
+GCA_038022485.1.gbff	China
+GCA_038104785.1.gbff	China
+GCA_038421865.1.gbff	South Korea
+GCA_038421895.1.gbff	South Korea
+GCA_038421905.1.gbff	South Korea
+GCA_038421915.1.gbff	South Korea
+GCA_038421925.1.gbff	South Korea
+GCA_038421955.1.gbff	South Korea
+GCA_038422005.1.gbff	South Korea
+GCA_038422035.1.gbff	South Korea
+GCA_038422065.1.gbff	South Korea
+GCA_038422075.1.gbff	South Korea
+GCA_038422085.1.gbff	South Korea
+GCA_038422115.1.gbff	South Korea
+GCA_038422125.1.gbff	South Korea
+GCA_038422185.1.gbff	South Korea
+GCA_038422225.1.gbff	South Korea
+GCA_038422265.1.gbff	South Korea
+GCA_038422275.1.gbff	South Korea
+GCA_038422285.1.gbff	South Korea
+GCA_038422295.1.gbff	South Korea
+GCA_038422325.1.gbff	Viet Nam
+GCA_038975775.1.gbff	China
+GCA_038975805.1.gbff	China
+GCA_039567005.1.gbff	Philippines
+GCA_039567015.1.gbff	Philippines
+GCA_039567025.1.gbff	Philippines
+GCA_039567045.1.gbff	Philippines
+GCA_039567055.1.gbff	Russia
+GCA_039567135.1.gbff	Philippines
+GCA_039567145.1.gbff	Philippines
+GCA_039567155.1.gbff	Philippines
+GCA_039567165.1.gbff	Philippines
+GCA_039567175.1.gbff	Philippines
+GCA_900380425.1.gbff	Estonia
